@@ -1,7 +1,7 @@
 ```
 Author: VelizarZ
 Branch: homework_2
-Commit: bc3da5be2e307520079d11d4679bf0a6fe770ad6
+Commit: 35fc5daee9c290dc2c9d10348a0a78c40f04579b
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -31,20 +31,17 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,6 +1,9 @@
+@@ -1,8 +1,9 @@
 
  Welcome to the fortune teller program!
 -Please enter your name: 
--Please enter the time of year when you were born: (pick from 'spring', 'summer', 'autumn', 'winter')
--Please enter an adjective: 
--Please enter another adjective: 
 +Please enter your name:
-+Please enter the time of year when you were born:
-+(pick from 'spring', 'summer', 'autumn', 'winter')
-+Please enter an adjective:
-+Please enter another adjective:
+ Please enter the time of year when you were born:
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+ Please enter an adjective:
+ Please enter another adjective:
 +
-+Here is your description:
+ Here is your description:
  You, the clever STL guru that eats UB for breakfast
 
 ```
@@ -53,9 +50,11 @@ echo You spring fearless clever | ./fortune_teller
 ```
 Welcome to the fortune teller program!
 Please enter your name: 
-Please enter the time of year when you were born: (pick from 'spring', 'summer', 'autumn', 'winter')
-Please enter an adjective: 
-Please enter another adjective: 
+Please enter the time of year when you were born:
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective:
+Please enter another adjective:
+Here is your description:
 You, the clever STL guru that eats UB for breakfast
 
 ```
