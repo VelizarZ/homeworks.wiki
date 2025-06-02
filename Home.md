@@ -1,7 +1,7 @@
 ```
-Author: VZlatev2002
-Branch: example-task
-Commit: 8eed7743626c384c552d7ad4b818b4b350922875
+Author: VelizarZ
+Branch: homework1
+Commit: 41dc3390c3bdb09f1f01bfa036a1cdc664f879fa
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
