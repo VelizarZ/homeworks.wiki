@@ -1,7 +1,7 @@
 ```
 Author: VelizarZ
-Branch: homework1
-Commit: d1adb464663923e3a9f2520c1c2a2da8435a274c
+Branch: homework_2
+Commit: 0b2bd69aae0114c604a4e1ca7a9bc6e3d097b149
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
